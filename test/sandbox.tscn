@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://u8rqaqoib4hk"]
+
+[ext_resource type="Script" uid="uid://c18mx7a8mxcfa" path="res://sandbox_xstate.gd" id="1_3h184"]
+
+[node name="Node2D" type="Node2D" unique_id=927598650]
+
+[node name="XState" type="XState" parent="." unique_id=1810676671]
+script = ExtResource("1_3h184")
